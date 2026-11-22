@@ -50,6 +50,9 @@ test("RAVAN reels and projector beam follow the motion controls", async ({
 }) => {
   await page.emulateMedia({ reducedMotion: "no-preference" });
   await page.goto("/projects/ravan");
+  await page
+    .locator('input[type="search"][id^="_r_"]')
+    .waitFor({ state: "attached" });
   const artwork = page.locator(".ravan-artwork");
   await page.locator(".os-project-motion").scrollIntoViewIfNeeded();
   const states = () =>
