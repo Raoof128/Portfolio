@@ -4,6 +4,14 @@
 
 > **What this file is.** A working log kept by the AI coding assistants used on this site, written for the next session and not edited for readers. Older entries keep the wording of their day, including claims that later audits corrected; the newest entries are at the top and the site itself is the current statement.
 
+### Raouf: 2026-11-22 (Australia/Sydney) — RAVAN joins the project explorer after FORMA
+
+- **Scope** — Add the public RAVAN project to the portfolio in all five languages.
+- **Summary** — The dossier describes playback from a private Google Drive library and links to the public repository. Its twin-reel projector has a still thumbnail, pause and resume controls, and a reduced-motion pose.
+- **Files changed** — Project data and translations, explorer order, artwork registry and SVG, route and browser tests, README and machine-readable project index.
+- **Verification** — The static export generated 183 pages. The security audit passed and the route audit found all 175 sitemap URLs. The RAVAN browser tests cover placement, navigation, the repository link and motion settings.
+- **Follow-up** — Physical LG C1 playback remains an open item in RAVAN's own documentation.
+
 ### Raouf: 2026-11-18 (Australia/Sydney) — Project pages and write-ups follow the repositories after their November fixes
 
 - **Scope**: Owner-requested consistency pass in all five languages after NanoMatch, SentinelFlow, the eBPF monitor, Mehr Guard, SimurghForge and Nexus Archive changed in their own repositories. Project Simurgh's text was not touched.

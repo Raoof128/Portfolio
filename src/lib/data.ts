@@ -174,6 +174,42 @@ export const projects: Record<string, Project> = {
       "Native iPhone and Apple Watch work remains in development; physical-device acceptance and App Store release are separate gates.",
     ],
   },
+  ravan: {
+    slug: "ravan",
+    title: "RAVAN",
+    category: "ENGINEERING",
+    year: "2026",
+    updatedAt: "2026-11-22",
+    description:
+      "A private cinema for the films in your Google Drive. RAVAN plays compatible files directly and uses FFmpeg to prepare the rest for the browser.",
+    fullDescription:
+      "RAVAN builds a film library from a Google Drive folder you choose. When you pick a film, the player can open a compatible MP4 directly. For other files, a background worker repackages the original video or converts it. You can choose an audio track, turn on subtitles and resume where you left off.",
+    problem:
+      "A film stored in Drive can use a container or codec the browser cannot play. Manually converting a whole library takes time and can needlessly re-encode video that already works.",
+    solution: [
+      "Inspect each file and choose the least costly playback path that works for the browser.",
+      "Limit conversion jobs on the server and make the prepared edition available once processing finishes.",
+    ],
+    proof: [
+      "The public repository includes a fictional preview library and browser tests for Chromium, Firefox and WebKit.",
+      "The browser is the primary client. The experimental LG C1 client still awaits playback verification on a physical TV.",
+    ],
+    tags: ["React", "TypeScript", "FFmpeg"],
+    links: { repo: "https://github.com/Raoof128/RAVAN" },
+    build: {
+      stack: ["React", "TypeScript", "FFmpeg", "Google Drive", "Cloudflare Workers"],
+      features: [
+        "Switch audio and text subtitle tracks during playback.",
+        "Save films to a watchlist and resume playback from the last saved position.",
+      ],
+    },
+    secure: {
+      measures: [
+        "Restrict sign-in to the owner with Google authentication and a second factor.",
+        "Read media from the selected Drive folder and serve it using private media tickets.",
+      ],
+    },
+  },
   "invisible-window-research": {
     slug: "invisible-window-research",
     title: "Invisible Window Research",

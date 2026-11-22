@@ -39,7 +39,7 @@ flowchart TD
 
 Detailed design notes are documented in [docs/ARCHITECTURE.md](./docs/ARCHITECTURE.md).
 
-Project explorer order: Zurvan → Aion → SentinelSSH → Gmail MCP → FORMA.
+Project explorer order: Zurvan → Aion → SentinelSSH → Gmail MCP → FORMA → RAVAN.
 
 Verified release `5b2016a` (14 November 2026): Gmail MCP has a five-language dossier, public repository link and animated sealed-courier SVG. Its documented pre-release qualification limits are retained.
 

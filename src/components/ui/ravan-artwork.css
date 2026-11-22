@@ -1,0 +1,47 @@
+.ravan-artwork {
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: center;
+  inline-size: 100%;
+  block-size: 100%;
+  background: #171524;
+}
+
+.ravan-projector {
+  block-size: 90%;
+  max-inline-size: 90%;
+  aspect-ratio: 1;
+}
+
+.ravan-projector svg {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .ravan-reel {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: ravan-wind 12s linear infinite;
+  }
+
+  .ravan-beam {
+    animation: ravan-project 4s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes ravan-wind {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+@keyframes ravan-project {
+  from {
+    opacity: 0.68;
+  }
+  to {
+    opacity: 1;
+  }
+}

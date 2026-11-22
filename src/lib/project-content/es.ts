@@ -77,6 +77,30 @@ export const esProjects = {
       "Los datos de invitado permanecen en el navegador sin cifrar; hay que guardar una copia antes de borrar los datos del sitio.",
     ],
   },
+  ravan: {
+    description:
+      "Un cine privado para las películas de tu Google Drive. RAVAN reproduce directamente los archivos compatibles y prepara los demás para el navegador con FFmpeg.",
+    fullDescription:
+      "RAVAN organiza las películas de la carpeta de Google Drive que elijas. Al seleccionar una, el reproductor puede abrir directamente un MP4 compatible. Para otros archivos, un proceso en segundo plano cambia el contenedor del vídeo o lo convierte. Puedes elegir la pista de audio, activar subtítulos y continuar donde lo dejaste.",
+    problem:
+      "Una película de Drive puede usar un contenedor o un códec incompatible con el navegador. Convertir toda la colección a mano lleva tiempo y puede volver a codificar vídeos que ya funcionan.",
+    solution: [
+      "Examinar cada archivo y elegir la opción compatible que requiera menos procesamiento.",
+      "Limitar las conversiones en el servidor y ofrecer la versión preparada cuando termine el proceso.",
+    ],
+    proof: [
+      "El repositorio público incluye un catálogo ficticio de muestra y pruebas para Chromium, Firefox y WebKit.",
+      "El navegador es el cliente principal. Queda por verificar la reproducción del cliente experimental para LG C1 en un televisor físico.",
+    ],
+    features: [
+      "Cambia de pista de audio o de subtítulos de texto durante la reproducción.",
+      "Añade películas a la lista de pendientes y continúa desde la última posición guardada.",
+    ],
+    measures: [
+      "Solo el propietario puede iniciar sesión mediante Google y un segundo factor.",
+      "Lee los archivos de la carpeta de Drive seleccionada y controla su entrega con permisos de reproducción privados.",
+    ],
+  },
   "invisible-window-research": {
     title: "Investigación de la ventana invisible",
     description:

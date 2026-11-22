@@ -5,6 +5,7 @@ export const projectSlugs = [
   "gmail-mcp",
   "sentinel-ssh",
   "forma",
+  "ravan",
   "invisible-window-research",
   "project-simurgh",
   "project-zurvan",

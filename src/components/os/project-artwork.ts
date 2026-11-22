@@ -21,6 +21,13 @@ export const projectArtworkRegistry = {
         (module) => module.SentinelSSHArtwork,
       ),
   },
+  ravan: {
+    background: "#171524",
+    load: () =>
+      import("@/components/ui/RavanArtwork").then(
+        (module) => module.RavanArtwork,
+      ),
+  },
   forma: {
     background: "#12201d",
     load: () =>
